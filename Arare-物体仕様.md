@@ -74,33 +74,34 @@ TODO
 
  - 静止物体のときは、`'isStatic': true`
 
-### isStatic センサー
+### isSensor センサー
 
  - センサーのときは、`'isSensor': true`
 
 ## 描画に関するプロパティ
 
-TODO:
+次のようにrender プロパティの中に書く
 
 ```
 'render': {
         'fillStyle': 'rgba(11,11,11,0.1)',
         'strokeStyle': 'blue',
-        'lineWidth': 10
+        'lineWidth': 10,
+        'sprite': {
+            'texture': './img/box.png'
+        }
 }
 ```
 
-## Sprite
-- 画像を指定する
+### fillStyle 塗りつぶし色
 
-```
-render: {
-     strokeStyle: '#ffffff',
-     sprite: {
-            texture: './img/box.png'
-     }
-}
-```
+### strokeStyle 線色
+
+### lineWidth 線幅
+
+### sprite 画像
+
+ - texture: 画像を指定する
 
 
 ## 動作に関するプロパティ
