@@ -27,7 +27,7 @@ window.ArareCode = {
 ## 言語プロパティ
 
 Arare 言語側から参照するためのプロパティ
-Arare 言語では、物体は変数から参照できる。
+Arare 言語では、物体は変数から参照できる値となる。
 
 ### concept 物体のグループ的な名称
 
@@ -42,7 +42,7 @@ Arare 言語では、物体は変数から参照できる。
 
  - 変数の値に相当する
 
-## Matter.js の描画
+## Matter.js の物理量
 
 ### shape 物体の描画される形状
 
@@ -66,32 +66,29 @@ Arare 言語では、物体は変数から参照できる。
  - 形状(shape)によっては無視される
  - 省略すると、width と同じになる
 
+### angle 角度
 
+TODO
 
+### isStatic 静止物体
 
+ - 静止物体のときは、`'isStatic': true`
 
-# Matter.js から使うプロパティ
+### isStatic センサー
+
+ - センサーのときは、`'isSensor': true`
+
+## 描画に関するプロパティ
+
+TODO:
+
 ```
-'width': 100, 'height': 50,
-'position': { 'x': 500, 'y': 500 },
-'angle': 0.2 * Math.PI,
 'render': {
         'fillStyle': 'rgba(11,11,11,0.1)',
         'strokeStyle': 'blue',
         'lineWidth': 10
-},
-'velocity': { x: 1, y: -300 },
-'isSensor': false,
+}
 ```
-
-# Arare拡張プロパティ
-
-## move 動きを指定する
-
-- 'swing' 左右に動く
-  * 'swing-width' 動く幅
-- 'updown' 上下に動く
-  * 'updown-height' 動く高さ
 
 ## Sprite
 - 画像を指定する
@@ -105,5 +102,13 @@ render: {
 }
 ```
 
-## Sensor
-後
+
+## 動作に関するプロパティ
+
+### move 動作の指定
+
+- 'swing' 左右に動く
+  * 'swing-width' 動く幅
+- 'updown' 上下に動く
+  * 'updown-height' 動く高さ
+
